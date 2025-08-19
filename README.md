@@ -180,9 +180,9 @@ case "boat":
 boat := factory.CreateVehicle("boat", "Yamaha", "WaveRunner")
 ```
 
-## Why Go's Composition Over Java's Inheritance 🆚
+## Why Go's Composition Over Java's Inheritance 
 
-### The Marriage Analogy 💍
+### The Marriage Analogy 
 
 **Java Inheritance** = "Choose your parent and stick with it forever"
 ```java
@@ -234,7 +234,7 @@ class SportsCar extends Car {
 }
 ```
 
-#### ✅ Go Composition Solution
+#### Go Composition Solution
 ```go
 // Flexible composition - change anytime
 type Vehicle struct {
